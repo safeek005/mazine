@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Magazine Co. — Turn Your Memories Into a Magazine.</title>
+  <meta name="description" content="Personalized printed luxury magazines as gifts and keepsakes. Create your custom magazine filled with photos, memories, and stories.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="view-landing-active">
+
+  <!-- Main Top Site Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <a href="#" class="brand-logo" id="brandLogoBtn" onclick="showView('landing'); return false;">
+      <span>The Magazine Co.</span>
+      <span class="dot"></span>
+    </a>
+
+    <nav class="header-nav-links" id="headerNavLinks">
+      <a href="#howItWorks" class="nav-link" onclick="showView('landing');">HOW IT WORKS</a>
+      <a href="#occasions" class="nav-link" onclick="showView('landing');">EDITIONS</a>
+      <a href="#pricing" class="nav-link" onclick="showView('landing');">PRICING</a>
+      <a href="#reviews" class="nav-link" onclick="showView('landing');">REVIEWS</a>
+    </nav>
+
+    <div class="header-center-preview-info" id="headerPreviewInfo" style="display: none;">
+      <div class="spread-indicator" id="spreadIndicator">
+        LOCATION: <span>COVER</span>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button class="nav-btn btn-cart" id="btnCartHeader">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+        CART (<span id="cartBadgeCount">0</span>)
+      </button>
+
+      <button class="nav-btn btn-contents-toggle" id="btnContents" style="display: none;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        CONTENTS
+      </button>
+
+      <button class="nav-btn btn-primary" id="btnHeaderCreate" onclick="openWizard()">
+        CREATE YOUR MAGAZINE
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ==========================================================================
+     1. VIEW LANDING: E-COMMERCE LANDING & PRODUCT EXPERIENCE
+     ========================================================================== -->
+  <main class="view-section active" id="viewLanding">
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="hero-badge">THE ORIGINAL PERSONALIZED PUBLICATION</div>
+        <h1 class="hero-title">
+          Turn Your Memories <em>Into a Magazine.</em>
+        </h1>
+        <p class="hero-subtitle">
+          Create a luxury personalized magazine filled with your photos, memories, and stories — professionally art-directed, printed on 200 GSM archival paper, and delivered to your doorstep.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-hero-primary" onclick="openWizard()">
+            CREATE YOUR MAGAZINE
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <a href="#howItWorks" class="btn-hero-secondary">
+            SEE HOW IT WORKS
+          </a>
+        </div>
+
+        <div class="hero-guarantee-pills">
+          <span>+ 200 GSM Matte Art Paper</span>
+          <span>+ Handcrafted Layflat Binding</span>
+          <span>+ Free Express Shipping Nationwide</span>
+        </div>
+      </div>
+
+      <!-- Hero Product Visual Mockup Showcase -->
+      <div class="hero-product-showcase">
+        <div class="hero-magazine-card" onclick="startCustomizing('birthday')">
+          <div class="hero-card-image">
+            <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.08 PM.jpeg" alt="Birthday Edition Cover">
+            <div class="card-hover-overlay">
+              <span>INTERACTIVE PREVIEW</span>
+            </div>
+          </div>
+          <div class="hero-card-meta">
+            <span class="edition-type">BIRTHDAY EDITION</span>
+            <h3>Sarah's 21st Keepsake</h3>
+            <span class="price-tag">From ₹549</span>
+          </div>
+        </div>
+
+        <div class="hero-magazine-card featured" onclick="startCustomizing('anniversary')">
+          <div class="hero-card-badge">MOST LOVED GIFT</div>
+          <div class="hero-card-image">
+            <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.13 PM.jpeg" alt="Anniversary Edition Cover">
+            <div class="card-hover-overlay">
+              <span>INTERACTIVE PREVIEW</span>
+            </div>
+          </div>
+          <div class="hero-card-meta">
+            <span class="edition-type">ANNIVERSARY EDITION</span>
+            <h3>A Decade Together</h3>
+            <span class="price-tag">From ₹699</span>
+          </div>
+        </div>
+
+        <div class="hero-magazine-card" onclick="startCustomizing('couple')">
+          <div class="hero-card-image">
+            <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.28 PM.jpeg" alt="Couple Edition Cover">
+            <div class="card-hover-overlay">
+              <span>INTERACTIVE PREVIEW</span>
+            </div>
+          </div>
+          <div class="hero-card-meta">
+            <span class="edition-type">COUPLE EDITION</span>
+            <h3>Our Chapter One</h3>
+            <span class="price-tag">From ₹549</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: What is The Magazine Co.? -->
+    <section class="brand-intro-section">
+      <div class="section-container">
+        <div class="intro-grid">
+          <div class="intro-left">
+            <span class="section-tag">WHAT IS THE MAGAZINE CO.?</span>
+            <h2 class="section-heading">
+              Digital chats vanish. <em>A printed magazine lasts a lifetime.</em>
+            </h2>
+          </div>
+          <div class="intro-right">
+            <p class="intro-text">
+              We take your favorite photos, voice notes, inside jokes, and cherished moments, and transform them into a modern editorial publication.
+            </p>
+            <p class="intro-subtext">
+              Each magazine is custom designed with editorial typography, full-spread photography, and archival paper quality — making it the most meaningful gift you can give.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: How It Works -->
+    <section class="how-it-works-section" id="howItWorks">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">THE PROCESS</span>
+          <h2 class="section-heading">How You Create Your Magazine</h2>
+          <p class="section-subheading">From your camera roll to a physical luxury publication in three easy steps.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Pick Your Edition</h3>
+            <p>Select from Birthday, Anniversary, Couple, Friendship, or Travel editions and choose your ideal page count (12 to 24 pages).</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Choose Creation Method</h3>
+            <p>Design it yourself in our online editor or let our editorial team handle the design for you.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Printed & Delivered</h3>
+            <p>We handcraft your magazine on 200 GSM archival matte paper with luxury thread binding and ship it in a protective gift package.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Occasions Grid -->
+    <section class="occasions-section" id="occasions">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">CURATED EDITIONS</span>
+          <h2 class="section-heading">Crafted for Every Chapter of Life</h2>
+          <p class="section-subheading">Choose an edition to start building your personalized story.</p>
+        </div>
+
+        <div class="occasions-grid-landing">
+          <div class="edition-card" onclick="startCustomizing('birthday')">
+            <div class="edition-image">
+              <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.20 PM.jpeg" alt="Birthday Edition">
+            </div>
+            <div class="edition-info">
+              <span class="edition-subtitle">FOR MILESTONE CELEBRATIONS</span>
+              <h3>Birthday Edition</h3>
+              <p>Celebrate years of memories, milestones, and hilarious moments with a custom birthday cover issue.</p>
+              <div class="edition-footer">
+                <span class="price">From ₹549</span>
+                <button class="btn-select-edition">BUILD THIS EDITION →</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="edition-card" onclick="startCustomizing('anniversary')">
+            <div class="edition-image">
+              <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.22 PM.jpeg" alt="Anniversary Edition">
+            </div>
+            <div class="edition-info">
+              <span class="edition-subtitle">FOR COUPLES & LOVE STORIES</span>
+              <h3>Anniversary Edition</h3>
+              <p>Document your relationship journey from first date to now in an unforgettable anniversary keepsake.</p>
+              <div class="edition-footer">
+                <span class="price">From ₹699</span>
+                <button class="btn-select-edition">BUILD THIS EDITION →</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="edition-card" onclick="startCustomizing('friendship')">
+            <div class="edition-image">
+              <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.27 PM.jpeg" alt="Friendship Edition">
+            </div>
+            <div class="edition-info">
+              <span class="edition-subtitle">FOR BEST FRIENDS & GROUPS</span>
+              <h3>Friendship Edition</h3>
+              <p>Compile unforgettable trips, late-night chats, and inside jokes into a hilarious group magazine.</p>
+              <div class="edition-footer">
+                <span class="price">From ₹549</span>
+                <button class="btn-select-edition">BUILD THIS EDITION →</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="edition-card" onclick="startCustomizing('travel')">
+            <div class="edition-image">
+              <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.31 PM.jpeg" alt="Travel Edition">
+            </div>
+            <div class="edition-info">
+              <span class="edition-subtitle">FOR VACATIONS & ADVENTURES</span>
+              <h3>Travel Edition</h3>
+              <p>Turn vacation photos and itinerary notes into a coffee-table style travel journal.</p>
+              <div class="edition-footer">
+                <span class="price">From ₹699</span>
+                <button class="btn-select-edition">BUILD THIS EDITION →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Archival Quality Features -->
+    <section class="quality-features-section">
+      <div class="section-container">
+        <div class="quality-grid">
+          <div class="quality-image-col">
+            <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.36 PM.jpeg" alt="Archival Quality Print Details">
+          </div>
+          <div class="quality-content-col">
+            <span class="section-tag">PHYSICAL CRAFTSMANSHIP</span>
+            <h2 class="section-heading">Printed to feel like a high-end Vogue or Kinfolk issue.</h2>
+            
+            <div class="feature-list">
+              <div class="feature-item">
+                <h4>200 GSM Velvet Matte Art Paper</h4>
+                <p>Heavyweight paper with a silky matte touch that resists fingerprints and preserves deep ink pigments.</p>
+              </div>
+              <div class="feature-item">
+                <h4>Layflat Thread-Sewn Binding</h4>
+                <p>Engineered to open completely flat across dual-page photo spreads without breaking the spine.</p>
+              </div>
+              <div class="feature-item">
+                <h4>Bespoke Editorial Typography</h4>
+                <p>Designed with luxury editorial layout grids, drop caps, pull quotes, and custom typography compositions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Customer Reviews -->
+    <section class="reviews-section" id="reviews">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">CUSTOMER REVIEWS</span>
+          <h2 class="section-heading">Loved by Over 5,000+ Gift Givers</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"When my wife opened her 10th anniversary magazine, she started crying happy tears. The paper quality and layout look exactly like a real store magazine!"</p>
+            <div class="review-author">
+              <strong>— Rohan Mehta</strong>
+              <span>Verified Buyer (Anniversary Edition)</span>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"The editor was super easy to use on my phone. Uploaded 25 photos from our Goa trip and it arrived in 4 days. Absolutely incredible quality."</p>
+            <div class="review-author">
+              <strong>— Ananya Sharma</strong>
+              <span>Verified Buyer (Travel Edition)</span>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"Hands down the best birthday gift I have ever given to my best friend. Everyone at the party was passing the magazine around!"</p>
+            <div class="review-author">
+              <strong>— Priya K.</strong>
+              <span>Verified Buyer (Birthday Edition)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Pricing Preview -->
+    <section class="pricing-section" id="pricing">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">TRANSPARENT PRICING</span>
+          <h2 class="section-heading">Choose Your Magazine Length</h2>
+          <p class="section-subheading">All prices include custom art direction, taxes, and free express delivery.</p>
+        </div>
+
+        <div class="pricing-cards-grid">
+          <div class="pricing-plan-card" onclick="openWizardWithPages(12, 549)">
+            <div class="plan-pages">12 Pages</div>
+            <div class="plan-price">₹549</div>
+            <p class="plan-desc">Perfect for quick birthday greetings or short trips.</p>
+            <ul class="plan-features">
+              <li>Up to 15 Photos</li>
+              <li>1 Personal Letter Insert</li>
+              <li>High Matte 200 GSM Paper</li>
+              <li>Free Shipping</li>
+            </ul>
+            <button class="btn-plan-select">SELECT 12 PAGES</button>
+          </div>
+
+          <div class="pricing-plan-card" onclick="openWizardWithPages(16, 699)">
+            <div class="plan-pages">16 Pages</div>
+            <div class="plan-price">₹699</div>
+            <p class="plan-desc">Great for celebrating friendships and annual recaps.</p>
+            <ul class="plan-features">
+              <li>Up to 25 Photos</li>
+              <li>Multiple Story Articles</li>
+              <li>High Matte 200 GSM Paper</li>
+              <li>Free Shipping</li>
+            </ul>
+            <button class="btn-plan-select">SELECT 16 PAGES</button>
+          </div>
+
+          <div class="pricing-plan-card featured" onclick="openWizardWithPages(20, 899)">
+            <div class="plan-badge">MOST POPULAR</div>
+            <div class="plan-pages">20 Pages</div>
+            <div class="plan-price">₹899</div>
+            <p class="plan-desc">Our recommended length for complete life stories & milestones.</p>
+            <ul class="plan-features">
+              <li>Up to 40 Photos</li>
+              <li>Full Photo Collages & Spreads</li>
+              <li>Dedicated Dedication Page</li>
+              <li>Free Express Shipping</li>
+            </ul>
+            <button class="btn-plan-select">SELECT 20 PAGES</button>
+          </div>
+
+          <div class="pricing-plan-card" onclick="openWizardWithPages(24, 1099)">
+            <div class="plan-pages">24 Pages</div>
+            <div class="plan-price">₹1099</div>
+            <p class="plan-desc">Deluxe album magazine for weddings, anniversaries & big memories.</p>
+            <ul class="plan-features">
+              <li>Up to 60 Photos</li>
+              <li>Unlimited Custom Text</li>
+              <li>Deluxe Hardcover Packaging</li>
+              <li>Free Express Shipping</li>
+            </ul>
+            <button class="btn-plan-select">SELECT 24 PAGES</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Hero Callout CTA -->
+    <section class="bottom-cta-section">
+      <div class="section-container text-center">
+        <h2>Ready to turn your favorite memories into a magazine?</h2>
+        <p>Start customizing your edition today. Takes less than 5 minutes to set up.</p>
+        <button class="btn-hero-primary" onclick="openWizard()">
+          CREATE YOUR MAGAZINE NOW
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==========================================================================
+     2. MODAL WIZARD: STEP 1 - CHOOSE EDITION & CREATION METHOD
+     ========================================================================== -->
+  <div class="modal-wizard-backdrop" id="modalWizard">
+    <div class="wizard-container">
+      <div class="wizard-header">
+        <div>
+          <span class="wizard-step-tag">STEP 1 OF 3</span>
+          <h2>Customize Your Magazine Edition</h2>
+        </div>
+        <button class="btn-close-wizard" onclick="closeWizard()">✕</button>
+      </div>
+
+      <div class="wizard-body">
+        <!-- 1. Edition Selector -->
+        <div class="wizard-field-group">
+          <label class="field-label">1. SELECT EDITION TYPE</label>
+          <div class="edition-pills-grid" id="editionPillsGrid">
+            <button class="pill-btn active" data-edition="birthday" onclick="selectWizardEdition(this, 'birthday')">Birthday Edition</button>
+            <button class="pill-btn" data-edition="anniversary" onclick="selectWizardEdition(this, 'anniversary')">Anniversary Edition</button>
+            <button class="pill-btn" data-edition="couple" onclick="selectWizardEdition(this, 'couple')">Couple Edition</button>
+            <button class="pill-btn" data-edition="friendship" onclick="selectWizardEdition(this, 'friendship')">Friendship Edition</button>
+            <button class="pill-btn" data-edition="travel" onclick="selectWizardEdition(this, 'travel')">Travel Edition</button>
+            <button class="pill-btn" data-edition="custom" onclick="selectWizardEdition(this, 'custom')">Custom Edition</button>
+          </div>
+        </div>
+
+        <!-- 2. Page Count Options -->
+        <div class="wizard-field-group">
+          <label class="field-label">2. CHOOSE PAGE COUNT</label>
+          <div class="page-count-options" id="pageCountOptions">
+            <div class="option-box" data-pages="12" data-price="549" onclick="selectWizardPages(this, 12, 549)">
+              <span class="pg-num">12 Pages</span>
+              <span class="pg-price">₹549</span>
+            </div>
+            <div class="option-box" data-pages="16" data-price="699" onclick="selectWizardPages(this, 16, 699)">
+              <span class="pg-num">16 Pages</span>
+              <span class="pg-price">₹699</span>
+            </div>
+            <div class="option-box active" data-pages="20" data-price="899" onclick="selectWizardPages(this, 20, 899)">
+              <span class="pg-tag">RECOMMENDED</span>
+              <span class="pg-num">20 Pages</span>
+              <span class="pg-price">₹899</span>
+            </div>
+            <div class="option-box" data-pages="24" data-price="1099" onclick="selectWizardPages(this, 24, 1099)">
+              <span class="pg-num">24 Pages</span>
+              <span class="pg-price">₹1099</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. HOW WOULD YOU LIKE TO CREATE YOUR MAGAZINE? (TWO CREATION METHODS) -->
+        <div class="wizard-field-group">
+          <label class="field-label">3. HOW WOULD YOU LIKE TO CREATE YOUR MAGAZINE?</label>
+          <div class="creation-method-grid">
+            
+            <!-- Method Card 1: Design It Yourself -->
+            <div class="method-card" id="methodCardSelf" onclick="selectCreationMethod('self')">
+              <span class="method-tag">FULL CREATIVE CONTROL</span>
+              <h4>DESIGN IT YOURSELF</h4>
+              <p>Choose your photos, edit your text, and customize the page layouts yourself in our editor.</p>
+              <div class="method-btn">DESIGN IT MYSELF →</div>
+            </div>
+
+            <!-- Method Card 2: Let Us Design It (Recommended) -->
+            <div class="method-card featured active" id="methodCardAssisted" onclick="selectCreationMethod('assisted')">
+              <span class="method-tag-badge">RECOMMENDED</span>
+              <span class="method-tag">ASSISTED DESIGN SERVICE</span>
+              <h4>LET THE MAGAZINE CO. DESIGN IT FOR ME</h4>
+              <p>Just send us your photos and details. Our editorial team will art-direct and arrange the magazine for you.</p>
+              <div class="method-btn primary">LET US DESIGN IT →</div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- 4. Self-Design Personalization Details (Shown when method === 'self') -->
+        <div class="wizard-field-group" id="wizSelfDetailsSection" style="display: none;">
+          <label class="field-label">4. RECIPIENT & PERSONALIZATION DETAILS</label>
+          <div class="wizard-form-grid">
+            <div class="form-input-group">
+              <label>Magazine Title</label>
+              <input type="text" id="wizInputTitle" value="Sarah's 21st" placeholder="e.g. Sarah's 21st Keepsake">
+            </div>
+
+            <div class="form-input-group">
+              <label>Recipient Name</label>
+              <input type="text" id="wizInputRecipient" value="Sarah" placeholder="e.g. Sarah">
+            </div>
+
+            <div class="form-input-group">
+              <label>Occasion / Subtitle</label>
+              <input type="text" id="wizInputOccasion" value="21st Birthday Edition" placeholder="e.g. 21st Birthday Edition">
+            </div>
+
+            <div class="form-input-group">
+              <label>Issue Date / Year</label>
+              <input type="text" id="wizInputDate" value="September 2026" placeholder="e.g. September 2026">
+            </div>
+
+            <div class="form-input-group full-width">
+              <label>Personal Dedication / Cover Letter</label>
+              <textarea id="wizInputDedication" rows="3" placeholder="Write a short letter or dedication message for page 1...">21 years of memories, laughter, and unforgettable moments. This magazine is dedicated to the person who makes every day brighter.</textarea>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="wizard-footer">
+        <div class="wizard-summary">
+          <span>Selected: <strong id="wizSummaryEdition">Birthday Edition (20 Pages)</strong></span>
+          <span class="summary-price" id="wizSummaryPrice">Total: ₹899</span>
+        </div>
+        <button class="btn-wizard-next" id="btnWizardNext" onclick="proceedFromWizard()">
+          PROCEED TO CREATION →
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+     3A. VIEW ASSISTED UPLOAD (PATH 2: LET US DESIGN IT FOR YOU)
+     ========================================================================== -->
+  <main class="view-section" id="viewAssistedUpload">
+    <div class="assisted-container">
+      
+      <div class="assisted-header text-center">
+        <button class="btn-assisted-back" onclick="showView('landing')">← Back to Home</button>
+        <span class="section-tag">ASSISTED DESIGN SERVICE</span>
+        <h1 class="assisted-hero-title">LET US TURN YOUR MEMORIES INTO A MAGAZINE.</h1>
+        <p class="assisted-hero-subtext">
+          You don't need to design anything. Just send us your photos and details. Our editorial team will create your magazine and share a preview with you for approval before printing.
+        </p>
+      </div>
+
+      <!-- Assisted Form & Upload Section -->
+      <div class="assisted-grid">
+        
+        <!-- Left Column: Details & Upload -->
+        <div class="assisted-form-col">
+          
+          <div class="form-section-box">
+            <h3>1. Magazine Details</h3>
+            <div class="form-grid-2">
+              <div class="input-field">
+                <label>Recipient Name *</label>
+                <input type="text" id="astRecipient" value="Sarah" placeholder="e.g. Sarah">
+              </div>
+              <div class="input-field">
+                <label>Magazine Title *</label>
+                <input type="text" id="astTitle" value="Sarah's 21st Keepsake" placeholder="e.g. Sarah's 21st">
+              </div>
+              <div class="input-field full-width">
+                <label>Occasion / Theme *</label>
+                <input type="text" id="astOccasion" value="Birthday Edition" placeholder="e.g. 21st Birthday Celebration">
+              </div>
+              <div class="input-field full-width">
+                <label>Personal Message / Letter Dedication</label>
+                <textarea id="astMessage" rows="3" placeholder="Write any message you want included in the magazine...">21 years of memories, laughter, and unforgettable moments. This magazine is dedicated to the person who makes every day brighter.</textarea>
+              </div>
+              <div class="input-field full-width">
+                <label>Optional Design Instructions</label>
+                <textarea id="astInstructions" rows="3" placeholder="Anything you'd like us to know? For example: favorite colors, important dates, special memories, preferred photos, or anything you'd like included.">Please use a clean minimalist layout style with warm ivory background tones.</textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section-box">
+            <h3>2. Upload Your Photos</h3>
+            <p class="upload-note">
+              You can upload all the photos you'd like us to consider. Our team will select and arrange them into the magazine.
+            </p>
+
+            <div class="upload-dropzone">
+              <label class="btn-assisted-upload">
+                <input type="file" id="assistedFileInput" accept="image/*" multiple onchange="handleAssistedUpload(event)">
+                + SELECT & UPLOAD PHOTOS
+              </label>
+              <span>Supports JPG, PNG, HEIC up to 50MB</span>
+            </div>
+
+            <!-- Uploaded Thumbnails Container -->
+            <div class="assisted-photos-grid" id="assistedPhotosGrid">
+              <!-- Default sample thumbnails -->
+              <div class="ast-photo-thumb">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.08 PM.jpeg" alt="Uploaded Photo">
+                <span class="remove-photo" onclick="this.parentElement.remove(); updateAssistedPhotoCount();">✕</span>
+              </div>
+              <div class="ast-photo-thumb">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.13 PM.jpeg" alt="Uploaded Photo">
+                <span class="remove-photo" onclick="this.parentElement.remove(); updateAssistedPhotoCount();">✕</span>
+              </div>
+              <div class="ast-photo-thumb">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.20 PM.jpeg" alt="Uploaded Photo">
+                <span class="remove-photo" onclick="this.parentElement.remove(); updateAssistedPhotoCount();">✕</span>
+              </div>
+              <div class="ast-photo-thumb">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.22 PM.jpeg" alt="Uploaded Photo">
+                <span class="remove-photo" onclick="this.parentElement.remove(); updateAssistedPhotoCount();">✕</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- What Happens Next Process Box -->
+          <div class="form-section-box what-happens-box">
+            <h3>WHAT HAPPENS NEXT</h3>
+            <div class="next-steps-list">
+              <div class="next-step-item">
+                <span class="step-badge">1</span>
+                <div>
+                  <h4>YOU UPLOAD YOUR PHOTOS & DETAILS</h4>
+                  <p>Submit your preferred images and instructions.</p>
+                </div>
+              </div>
+              <div class="next-step-item">
+                <span class="step-badge">2</span>
+                <div>
+                  <h4>OUR TEAM DESIGNS YOUR MAGAZINE</h4>
+                  <p>Our editorial art directors curate and lay out your story.</p>
+                </div>
+              </div>
+              <div class="next-step-item">
+                <span class="step-badge">3</span>
+                <div>
+                  <h4>WE SEND YOU A PREVIEW FOR APPROVAL</h4>
+                  <p>You review the complete digital proof via WhatsApp / Email before printing.</p>
+                </div>
+              </div>
+              <div class="next-step-item">
+                <span class="step-badge">4</span>
+                <div>
+                  <h4>ONCE APPROVED, WE PRINT & DELIVER IT</h4>
+                  <p>Handcrafted on 200 GSM archival paper and delivered to your doorstep.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Order Summary Card -->
+        <div class="assisted-summary-col">
+          <div class="assisted-summary-card">
+            <h3>YOUR MAGAZINE REQUEST</h3>
+
+            <div class="summary-details-list">
+              <div class="sum-row">
+                <span>Edition:</span>
+                <strong id="astSumEdition">Birthday Edition</strong>
+              </div>
+              <div class="sum-row">
+                <span>Pages:</span>
+                <strong id="astSumPages">20 Pages</strong>
+              </div>
+              <div class="sum-row">
+                <span>Creation Method:</span>
+                <strong style="color: var(--accent-burgundy);">Designed by The Magazine Co.</strong>
+              </div>
+              <div class="sum-row">
+                <span>Recipient:</span>
+                <strong id="astSumRecipient">Sarah</strong>
+              </div>
+              <div class="sum-row">
+                <span>Photos Uploaded:</span>
+                <strong id="astSumPhotoCount">4 Photos</strong>
+              </div>
+              <div class="sum-row total-row">
+                <span>TOTAL PRICE:</span>
+                <strong id="astSumPrice">₹899</strong>
+              </div>
+            </div>
+
+            <button class="btn-assisted-proceed" onclick="proceedAssistedToOrder()">
+              CONTINUE TO ORDER →
+            </button>
+
+            <div class="assisted-guarantee-note">
+              <span>+ Free WhatsApp Proof Review Before Printing</span>
+              <span>+ Includes All Taxes & Express Delivery</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- ==========================================================================
+     3B. VIEW CUSTOMIZER: CONSUMER MAGAZINE EDITOR INTERFACE (PATH 1: SELF-DESIGN)
+     ========================================================================== -->
+  <main class="view-section" id="viewCustomizer">
+    
+    <!-- Editor Header Toolbar -->
+    <div class="editor-header">
+      <div class="editor-header-left">
+        <button class="btn-editor-back" onclick="showView('landing')">
+          ← Exit
+        </button>
+        <div class="editor-title-info">
+          <span class="editor-badge" id="editorBadge">STEP 2: CUSTOMIZE PAGES</span>
+          <h3 id="editorMagazineTitle">Sarah's 21st — Birthday Edition</h3>
+        </div>
+      </div>
+
+      <div class="editor-header-actions">
+        <button class="btn-editor-secondary" onclick="alert('Draft saved locally in browser storage!')">
+          Save Draft
+        </button>
+
+        <button class="btn-editor-preview" id="btnLaunch3DPreview" onclick="showView('3dpreview')">
+          PREVIEW 3D MAGAZINE
+        </button>
+
+        <button class="btn-editor-primary" onclick="addCustomizedToCart()">
+          ADD TO CART — <span id="customizerCartPrice">₹899</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Editor Main Workspace Split -->
+    <div class="editor-workspace">
+      
+      <!-- Left Sidebar: Tools & Library Tabs -->
+      <aside class="editor-sidebar-left">
+        
+        <div class="sidebar-tab-nav">
+          <button class="tab-btn active" onclick="switchEditorTab('photos')">Photos</button>
+          <button class="tab-btn" onclick="switchEditorTab('text')">Text</button>
+          <button class="tab-btn" onclick="switchEditorTab('pages')">Spreads</button>
+          <button class="tab-btn" onclick="switchEditorTab('layouts')">Layouts</button>
+        </div>
+
+        <div class="sidebar-tab-contents">
+          
+          <!-- TAB 1: PHOTOS LIBRARY & UPLOAD -->
+          <div class="tab-content active" id="tabPhotos">
+            <div class="upload-box-wrapper">
+              <label class="btn-upload-file">
+                <input type="file" id="photoFileInput" accept="image/*" multiple onchange="handlePhotoUpload(event)">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="17 8 12 3 7 8"></polyline>
+                  <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                + UPLOAD LOCAL PHOTOS
+              </label>
+              <p class="upload-hint">Upload photos from your computer or phone to place them on the page.</p>
+            </div>
+
+            <div class="photo-library-header">
+              <span>PHOTO LIBRARY (<span id="photoCountNum">8</span>)</span>
+            </div>
+
+            <div class="photo-library-grid" id="photoLibraryGrid">
+              <!-- Default editorial stock images from workspace -->
+              <div class="library-photo-item active" onclick="selectLibraryPhoto(this, 'ohotos/WhatsApp Image 2026-09-03 at 3.18.08 PM.jpeg')">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.08 PM.jpeg" alt="Sample 1">
+              </div>
+              <div class="library-photo-item" onclick="selectLibraryPhoto(this, 'ohotos/WhatsApp Image 2026-09-03 at 3.18.13 PM.jpeg')">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.13 PM.jpeg" alt="Sample 2">
+              </div>
+              <div class="library-photo-item" onclick="selectLibraryPhoto(this, 'ohotos/WhatsApp Image 2026-09-03 at 3.18.20 PM.jpeg')">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.20 PM.jpeg" alt="Sample 3">
+              </div>
+              <div class="library-photo-item" onclick="selectLibraryPhoto(this, 'ohotos/WhatsApp Image 2026-09-03 at 3.18.22 PM.jpeg')">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.22 PM.jpeg" alt="Sample 4">
+              </div>
+              <div class="library-photo-item" onclick="selectLibraryPhoto(this, 'ohotos/WhatsApp Image 2026-09-03 at 3.18.27 PM.jpeg')">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.27 PM.jpeg" alt="Sample 5">
+              </div>
+              <div class="library-photo-item" onclick="selectLibraryPhoto(this, 'ohotos/WhatsApp Image 2026-09-03 at 3.18.28 PM.jpeg')">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.28 PM.jpeg" alt="Sample 6">
+              </div>
+              <div class="library-photo-item" onclick="selectLibraryPhoto(this, 'ohotos/WhatsApp Image 2026-09-03 at 3.18.31 PM.jpeg')">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.31 PM.jpeg" alt="Sample 7">
+              </div>
+              <div class="library-photo-item" onclick="selectLibraryPhoto(this, 'ohotos/WhatsApp Image 2026-09-03 at 3.18.36 PM.jpeg')">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.36 PM.jpeg" alt="Sample 8">
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: TEXT EDITING -->
+          <div class="tab-content" id="tabText">
+            <div class="text-editor-fields">
+              <div class="input-field">
+                <label>Page Headline / Title</label>
+                <input type="text" id="edTextTitle" value="Some Moments Deserve More Than a Message" oninput="updateLiveSpreadText()">
+              </div>
+              <div class="input-field">
+                <label>Subtitle / Category</label>
+                <input type="text" id="edTextSubtitle" value="MORE THAN A GIFT" oninput="updateLiveSpreadText()">
+              </div>
+              <div class="input-field">
+                <label>Body Paragraph / Story</label>
+                <textarea id="edTextBody" rows="4" oninput="updateLiveSpreadText()">We turn your photographs, written notes, voice notes, and cherished memories into a professionally art-directed editorial publication.</textarea>
+              </div>
+              <div class="input-field">
+                <label>Pull Quote Text</label>
+                <textarea id="edTextQuote" rows="3" oninput="updateLiveSpreadText()">"Ordinary messages disappear in digital chats. A printed magazine becomes something you can physically hold, return to, and keep forever."</textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: PAGES & SPREADS SELECTOR -->
+          <div class="tab-content" id="tabPages">
+            <div class="spreads-thumbs-grid" id="spreadsThumbsGrid">
+              <div class="spread-thumb-item active" onclick="switchCustomizerSpread(0)">
+                <span class="thumb-label">COVER</span>
+              </div>
+              <div class="spread-thumb-item" onclick="switchCustomizerSpread(1)">
+                <span class="thumb-label">SPREAD 01–02</span>
+              </div>
+              <div class="spread-thumb-item" onclick="switchCustomizerSpread(2)">
+                <span class="thumb-label">SPREAD 03–04</span>
+              </div>
+              <div class="spread-thumb-item" onclick="switchCustomizerSpread(3)">
+                <span class="thumb-label">SPREAD 05–06</span>
+              </div>
+              <div class="spread-thumb-item" onclick="switchCustomizerSpread(4)">
+                <span class="thumb-label">SPREAD 07–08</span>
+              </div>
+              <div class="spread-thumb-item" onclick="switchCustomizerSpread(5)">
+                <span class="thumb-label">SPREAD 09–10</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 4: LAYOUTS -->
+          <div class="tab-content" id="tabLayouts">
+            <div class="layouts-options">
+              <div class="layout-card active">
+                <h4>Classic Editorial</h4>
+                <p>Large headline, full photo frame, serif pull quotes.</p>
+              </div>
+              <div class="layout-card">
+                <h4>Photo Grid Collage</h4>
+                <p>Multiple photo slots with caption details.</p>
+              </div>
+              <div class="layout-card">
+                <h4>Minimalist Letter</h4>
+                <p>Clean typography focus with single portrait photo.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+      <!-- Center Canvas: Active Page Spread Preview & Interactive Slots -->
+      <section class="editor-canvas-stage">
+        
+        <div class="canvas-header-info">
+          <span>Active Spread: <strong id="canvasSpreadLabel">COVER PAGE</strong></span>
+          <span class="canvas-hint">Click any image placeholder or text field on the canvas to edit</span>
+        </div>
+
+        <div class="magazine-canvas-container" id="magazineCanvasContainer">
+          
+          <!-- Live Interactive 2-Page Canvas Spread -->
+          <div class="canvas-spread-frame" id="canvasSpreadFrame">
+            
+            <!-- Left Page Canvas -->
+            <div class="canvas-page page-left" id="canvasPageLeft">
+              <div class="canvas-page-header">
+                <span id="canvasPageLeftHeader">THE MAGAZINE CO.</span>
+                <span id="canvasPageLeftNum">COVER</span>
+              </div>
+
+              <div class="canvas-page-body" id="canvasPageLeftBody">
+                <div class="canvas-hero-cover" id="canvasCoverHero">
+                  <div class="canvas-photo-slot" onclick="openPhotoPickerForSlot('cover')">
+                    <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.08 PM.jpeg" id="canvasCoverImg" alt="Cover Image">
+                    <div class="slot-edit-overlay">Click to Change Photo</div>
+                  </div>
+                  <div class="cover-text-block">
+                    <span class="cover-issue" id="canvasCoverIssue">N° 01 — KEEPSAKE</span>
+                    <h1 class="cover-main-title" id="canvasCoverTitle">Sarah's 21st <span>In a Magazine.</span></h1>
+                    <p class="cover-subtitle" id="canvasCoverSub">A keepsake, printed for Sarah.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Page Canvas -->
+            <div class="canvas-page page-right" id="canvasPageRight">
+              <div class="canvas-page-header">
+                <span id="canvasPageRightHeader">EDITORIAL INTRO</span>
+                <span id="canvasPageRightNum">01</span>
+              </div>
+
+              <div class="canvas-page-body" id="canvasPageRightBody">
+                <span class="canvas-subtitle" id="canvasRightSub">MORE THAN A GIFT</span>
+                <h2 class="canvas-title" id="canvasRightTitle">Some Moments <em>Deserve More</em> Than a Message.</h2>
+                
+                <div class="canvas-photo-slot" onclick="openPhotoPickerForSlot('page1')">
+                  <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.13 PM.jpeg" id="canvasPage1Img" alt="Spread Photo">
+                  <div class="slot-edit-overlay">Click to Change Photo</div>
+                </div>
+
+                <div class="canvas-pullquote" id="canvasRightQuote">
+                  "Ordinary messages disappear in digital chats. A printed magazine becomes something you can physically hold and keep forever."
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Bottom Page Controls Bar -->
+        <div class="editor-bottom-bar">
+          <button class="btn-spread-nav" onclick="prevCustomizerSpread()">← Previous Spread</button>
+          <span class="spread-counter-text" id="spreadCounterText">Spread 1 of 6</span>
+          <button class="btn-spread-nav" onclick="nextCustomizerSpread()">Next Spread →</button>
+        </div>
+
+      </section>
+
+      <!-- Right Inspector Panel -->
+      <aside class="editor-sidebar-right">
+        <div class="inspector-header">
+          <span>ELEMENT INSPECTOR</span>
+        </div>
+        <div class="inspector-body">
+          <div class="inspector-section">
+            <label>Selected Element</label>
+            <div class="selected-element-badge" id="inspElementBadge">Main Cover Photo</div>
+          </div>
+          
+          <div class="inspector-section">
+            <label>Image Fit & Frame</label>
+            <div class="btn-group-sm">
+              <button class="btn-sm active">Cover Fit</button>
+              <button class="btn-sm">Contain</button>
+              <button class="btn-sm">Center Crop</button>
+            </div>
+          </div>
+
+          <div class="inspector-section">
+            <label>Editorial Border</label>
+            <div class="btn-group-sm">
+              <button class="btn-sm active">Thin Brass</button>
+              <button class="btn-sm">Charcoal Frame</button>
+              <button class="btn-sm">Borderless</button>
+            </div>
+          </div>
+
+          <div class="inspector-section">
+            <label>Quick Tip</label>
+            <p class="inspector-tip">
+              Click <strong>"PREVIEW 3D MAGAZINE"</strong> at any time to see your changes applied directly inside our realistic interactive page-turning book engine!
+            </p>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+
+  <!-- ==========================================================================
+     4. VIEW 3D PREVIEW: REALISTIC 3D INTERACTIVE PAGE-FLIP BOOK STAGE
+     ========================================================================== -->
+  <main class="view-section" id="view3DPreview">
+    <div class="app-viewport">
+      
+      <!-- 3D Book Control Header -->
+      <div class="preview-3d-toolbar">
+        <button class="btn-preview-back" onclick="showView('customizer')">
+          ← Back to Editor
+        </button>
+
+        <div class="preview-3d-title">
+          <span>REAL-TIME 3D PREVIEW</span>
+        </div>
+
+        <div class="preview-3d-actions">
+          <button class="nav-btn btn-contents-toggle" id="btn3DContents">
+            CONTENTS
+          </button>
+
+          <button class="nav-btn btn-primary" onclick="addCustomizedToCart()">
+            ADD TO CART — <span id="previewCartPrice">₹899</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 3D Book Stage -->
+      <div class="scene-stage">
+        
+        <div class="book-wrapper" id="bookWrapper">
+          <div class="book-spine-line"></div>
+
+          <!-- Base Page Left -->
+          <div class="base-page left">
+            <div class="page-content dark-paper">
+              <div class="page-meta-header">
+                <span>THE MAGAZINE CO.</span>
+                <span class="page-num">END</span>
+              </div>
+              <div class="spread-body" style="text-align: center;">
+                <h3 class="editorial-title" style="font-size: 2.2rem; color: var(--accent-brass);">YOUR STORY. PRINTED.</h3>
+                <p class="editorial-paragraph">A physical keepsake crafted to last a lifetime.</p>
+              </div>
+              <div class="page-meta-header" style="border: none;">
+                <span>ISSUE N° 2026</span>
+                <span>KEEPSAKE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Base Page Right -->
+          <div class="base-page right">
+            <div class="page-content dark-paper">
+              <div class="page-meta-header">
+                <span>ORDER YOUR EDITION</span>
+                <span class="page-num">10</span>
+              </div>
+              <div class="spread-body" style="text-align: center;">
+                <h3 class="editorial-title" style="font-size: 2rem;">SOME STORIES DESERVE TO BE KEPT.</h3>
+                <p class="editorial-paragraph">Ready to turn your favorite memories into a magazine?</p>
+              </div>
+              <div class="page-meta-header" style="border: none;">
+                <span>THE MAGAZINE CO.</span>
+                <span>₹549 – ₹1099</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D SHEET 0: COVER & SPREAD 01 -->
+          <div class="book-sheet" id="sheet0">
+            <div class="cast-shadow"></div>
+            <div class="paper-texture"></div>
+
+            <div class="sheet-face face-front">
+              <div class="cover-layout">
+                <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.08 PM.jpeg" id="book3DCoverImg" alt="Magazine Cover" class="cover-bg-image">
+                <div class="cover-overlay">
+                  <div class="cover-header-brand">
+                    <span>THE MAGAZINE CO.</span>
+                    <span class="cover-issue-tag" id="book3DIssueTag">N° 01 — KEEPSAKE</span>
+                  </div>
+
+                  <div class="cover-hero-title">
+                    <h1 id="book3DCoverTitle">Sarah's 21st <span>In a Magazine.</span></h1>
+                    <p id="book3DCoverSub">A keepsake, printed for Sarah.</p>
+                  </div>
+
+                  <div class="cover-cta-box">
+                    <button class="btn-open-book" id="btnOpenBook">
+                      OPEN THE MAGAZINE
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sheet-face face-back">
+              <div class="page-content warm-paper">
+                <div class="page-meta-header">
+                  <span>EDITORIAL INTRO</span>
+                  <span class="page-num">01</span>
+                </div>
+                <div class="spread-body">
+                  <span class="editorial-subtitle" id="book3DPage1Sub">MORE THAN A GIFT</span>
+                  <h2 class="editorial-title large" id="book3DPage1Title">Some Moments <em>Deserve More</em> Than a Message.</h2>
+                  <div class="pull-quote" id="book3DPage1Quote">
+                    "Ordinary messages disappear in digital chats. A printed magazine becomes something you can physically hold, return to, and keep forever."
+                  </div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>VOLUME I</span>
+                  <span>PHYSICAL KEEPSAKE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D SHEET 1: SPREAD 02 & 03 -->
+          <div class="book-sheet" id="sheet1">
+            <div class="cast-shadow"></div>
+            <div class="paper-texture"></div>
+
+            <div class="sheet-face face-front">
+              <div class="page-content">
+                <div class="page-meta-header">
+                  <span>MEMORIES</span>
+                  <span class="page-num">02</span>
+                </div>
+                <div class="spread-body">
+                  <div class="photo-frame" style="height: 280px;">
+                    <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.13 PM.jpeg" id="book3DPage2Img" alt="Personalized Moments">
+                  </div>
+                  <p class="editorial-paragraph" id="book3DPage2Body">
+                    We turn your photographs, written notes, voice notes, and cherished memories into a professionally art-directed editorial publication.
+                  </p>
+                  <div class="photo-caption">FEATURED EDITION — A STORY YOU CAN HOLD</div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>THE MAGAZINE CO.</span>
+                  <span>PAGE 02</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sheet-face face-back">
+              <div class="page-content">
+                <div class="page-meta-header">
+                  <span>OCCASIONS</span>
+                  <span class="page-num">03</span>
+                </div>
+                <div class="spread-body">
+                  <span class="editorial-subtitle">YOUR MOMENT. YOUR EDITION.</span>
+                  <h2 class="editorial-title medium">Crafted for <em>Every Chapter</em> of Life.</h2>
+                  <p class="editorial-paragraph">
+                    From milestone birthdays to quiet anniversaries, our magazines capture the essence of what matters most.
+                  </p>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>CATEGORIES</span>
+                  <span>PAGE 03</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D SHEET 2: SPREAD 04 & 05 -->
+          <div class="book-sheet" id="sheet2">
+            <div class="cast-shadow"></div>
+            <div class="paper-texture"></div>
+
+            <div class="sheet-face face-front">
+              <div class="page-content warm-paper">
+                <div class="page-meta-header">
+                  <span>GALLERY</span>
+                  <span class="page-num">04</span>
+                </div>
+                <div class="spread-body">
+                  <div class="occasions-grid">
+                    <div class="occasion-card">
+                      <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.20 PM.jpeg" alt="Birthdays">
+                      <div class="occasion-tag">Birthdays</div>
+                    </div>
+                    <div class="occasion-card">
+                      <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.22 PM.jpeg" alt="Anniversaries">
+                      <div class="occasion-tag">Anniversaries</div>
+                    </div>
+                    <div class="occasion-card">
+                      <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.23 PM.jpeg" alt="Weddings">
+                      <div class="occasion-tag">Weddings</div>
+                    </div>
+                    <div class="occasion-card">
+                      <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.27 PM.jpeg" alt="Friendship">
+                      <div class="occasion-tag">Friendship</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>CURATED EDITIONS</span>
+                  <span>PAGE 04</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sheet-face face-back">
+              <div class="page-content">
+                <div class="page-meta-header">
+                  <span>PORTFOLIO</span>
+                  <span class="page-num">05</span>
+                </div>
+                <div class="spread-body">
+                  <span class="editorial-subtitle">OUR WORK</span>
+                  <h2 class="editorial-title medium">Handcrafted <em>Publication Showcase</em></h2>
+                  <div class="portfolio-feature">
+                    <span class="issue-badge">ISSUE N° 14 — ANNIVERSARY</span>
+                    <div class="photo-frame" style="height: 220px;">
+                      <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.28 PM.jpeg" alt="Magazine Issue N14">
+                    </div>
+                    <p class="editorial-paragraph">
+                      "When she opened the magazine, she cried. It was so much more meaningful than any ordinary gift."
+                    </p>
+                  </div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>THE MAGAZINE CO.</span>
+                  <span>PAGE 05</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D SHEET 3: SPREAD 06 & 07 -->
+          <div class="book-sheet" id="sheet3">
+            <div class="cast-shadow"></div>
+            <div class="paper-texture"></div>
+
+            <div class="sheet-face face-front">
+              <div class="page-content">
+                <div class="page-meta-header">
+                  <span>PORTFOLIO</span>
+                  <span class="page-num">06</span>
+                </div>
+                <div class="spread-body">
+                  <div class="portfolio-feature">
+                    <span class="issue-badge">ISSUE N° 22 — BIRTHDAY EDITION</span>
+                    <div class="photo-frame" style="height: 260px;">
+                      <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.31 PM.jpeg" alt="Magazine Issue N22">
+                    </div>
+                    <div class="photo-caption">PRINTED ON 200 GSM MATTE ART PAPER</div>
+                  </div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>EXCELLENCE</span>
+                  <span>PAGE 06</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sheet-face face-back">
+              <div class="page-content warm-paper">
+                <div class="page-meta-header">
+                  <span>THE PROCESS</span>
+                  <span class="page-num">07</span>
+                </div>
+                <div class="spread-body">
+                  <span class="editorial-subtitle">HOW IT BECOMES YOUR STORY</span>
+                  <h2 class="editorial-title medium">Four Steps to a <em>Permanent Keepsake</em></h2>
+                  <div class="process-list">
+                    <div class="process-item">
+                      <div class="process-num">01</div>
+                      <div class="process-info">
+                        <h4>YOU SHARE</h4>
+                        <p>Send us your photos, favorite memories, written messages and moments.</p>
+                      </div>
+                    </div>
+                    <div class="process-item">
+                      <div class="process-num">02</div>
+                      <div class="process-info">
+                        <h4>WE DESIGN</h4>
+                        <p>Our editorial team layout your story into a stunning custom magazine.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>CRAFTING</span>
+                  <span>PAGE 07</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D SHEET 4: SPREAD 08 & 09 -->
+          <div class="book-sheet" id="sheet4">
+            <div class="cast-shadow"></div>
+            <div class="paper-texture"></div>
+
+            <div class="sheet-face face-front">
+              <div class="page-content warm-paper">
+                <div class="page-meta-header">
+                  <span>THE PROCESS</span>
+                  <span class="page-num">08</span>
+                </div>
+                <div class="spread-body">
+                  <div class="process-list">
+                    <div class="process-item">
+                      <div class="process-num">03</div>
+                      <div class="process-info">
+                        <h4>WE PRINT</h4>
+                        <p>Printed on high-grade editorial paper with rich pigment inks and smooth binding.</p>
+                      </div>
+                    </div>
+                    <div class="process-item">
+                      <div class="process-num">04</div>
+                      <div class="process-info">
+                        <h4>YOU KEEP IT</h4>
+                        <p>Delivered directly to your doorstep as a gift worth holding onto forever.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="photo-frame" style="height: 160px; margin-top: 10px;">
+                    <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.36 PM.jpeg" alt="Printing Process">
+                  </div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>DELIVERY</span>
+                  <span>PAGE 08</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sheet-face face-back">
+              <div class="page-content">
+                <div class="page-meta-header">
+                  <span>ORDER YOUR EDITION</span>
+                  <span class="page-num">09</span>
+                </div>
+                <div class="spread-body">
+                  <span class="editorial-subtitle">CHOOSE YOUR EDITION</span>
+                  <h2 class="editorial-title medium">Select the <em>Perfect Length</em></h2>
+                  
+                  <div class="pricing-grid">
+                    <div class="pricing-card">
+                      <div class="pricing-pages">12 Pages</div>
+                      <div class="pricing-price">₹549</div>
+                    </div>
+                    <div class="pricing-card">
+                      <div class="pricing-pages">16 Pages</div>
+                      <div class="pricing-price">₹699</div>
+                    </div>
+                    <div class="pricing-card featured">
+                      <div class="pricing-badge">MOST LOVED</div>
+                      <div class="pricing-pages">20 Pages</div>
+                      <div class="pricing-price">₹899</div>
+                    </div>
+                    <div class="pricing-card">
+                      <div class="pricing-pages">24 Pages</div>
+                      <div class="pricing-price">₹1099</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>INCLUDES ALL TAXES</span>
+                  <span>PAGE 09</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D SHEET 5: SPREAD 10 & BACK COVER -->
+          <div class="book-sheet" id="sheet5">
+            <div class="cast-shadow"></div>
+            <div class="paper-texture"></div>
+
+            <div class="sheet-face face-front">
+              <div class="page-content">
+                <div class="page-meta-header">
+                  <span>ORDER DETAILS</span>
+                  <span class="page-num">10</span>
+                </div>
+                <div class="spread-body">
+                  <h3 class="editorial-title medium">Every Order Includes:</h3>
+                  <div class="process-list" style="margin-top: 10px;">
+                    <div class="process-item" style="border: none; padding-bottom: 8px;">
+                      <div class="process-num" style="font-size: 1.2rem;">+</div>
+                      <div class="process-info">
+                        <h4>PERSONALIZED COVER & TITLE</h4>
+                        <p>Custom magazine title, issue number, and date.</p>
+                      </div>
+                    </div>
+                    <div class="process-item" style="border: none; padding-bottom: 8px;">
+                      <div class="process-num" style="font-size: 1.2rem;">+</div>
+                      <div class="process-info">
+                        <h4>FREE MESSAGE INSERT</h4>
+                        <p>Special dedicated letter page included at no extra cost.</p>
+                      </div>
+                    </div>
+                    <div class="process-item" style="border: none; padding-bottom: 8px;">
+                      <div class="process-num" style="font-size: 1.2rem;">+</div>
+                      <div class="process-info">
+                        <h4>FREE SHIPPING NATIONWIDE</h4>
+                        <p>Delivered safely in protective luxury packaging.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="page-meta-header" style="border: none;">
+                  <span>THE MAGAZINE CO.</span>
+                  <span>PAGE 10</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sheet-face face-back">
+              <div class="back-cover-layout">
+                <div>
+                  <span class="editorial-subtitle" style="color: var(--accent-brass);">THE MAGAZINE CO.</span>
+                  <h2 class="editorial-title" style="font-size: 2.8rem; margin-top: 14px;">Some stories <em>deserve to be kept.</em></h2>
+                  <p class="editorial-paragraph" style="margin-top: 12px;">Make yours one of them.</p>
+                </div>
+
+                <div>
+                  <button class="btn-whatsapp-order" onclick="addCustomizedToCart()">
+                    ORDER THIS CUSTOM EDITION
+                  </button>
+                </div>
+
+                <div style="font-family: var(--font-sans); font-size: 0.65rem; color: #8C867D; letter-spacing: 0.2em;">
+                  © 2026 THE MAGAZINE CO. ALL RIGHTS RESERVED.
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="drag-hint" id="dragHint">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 16l-4-4m0 0l4-4m-4 4h18"></path>
+          </svg>
+          DRAG OR SWIPE PAGE CORNER TO FLIP
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+          </svg>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- ==========================================================================
+     5. CART DRAWER COMPONENT
+     ========================================================================== -->
+  <div class="cart-drawer-backdrop" id="cartDrawer">
+    <div class="cart-drawer-panel">
+      <div class="cart-drawer-header">
+        <h3>YOUR CART (<span id="cartItemCountText">1</span>)</h3>
+        <button class="btn-close-cart" id="btnCloseCart" onclick="closeCartDrawer()">✕</button>
+      </div>
+
+      <div class="cart-drawer-body" id="cartDrawerBody">
+        <div class="cart-item-card">
+          <div class="cart-item-thumb">
+            <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.08 PM.jpeg" id="cartItemImg" alt="Magazine Thumb">
+          </div>
+          <div class="cart-item-details">
+            <span class="item-edition-tag" id="cartItemEdition">BIRTHDAY EDITION</span>
+            <h4 id="cartItemTitle">Sarah's 21st Keepsake</h4>
+            <p class="item-meta" id="cartItemMeta">20 Pages • Recipient: Sarah</p>
+            <span class="item-method-badge" id="cartItemMethod">Designed by The Magazine Co.</span>
+            <div class="item-actions" style="margin-top: 8px;">
+              <button class="btn-text-action" id="btnCartEditItem" onclick="editCartItem()">Edit Customization</button>
+              <span class="item-price" id="cartItemPrice">₹899</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-drawer-footer">
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">₹899</strong>
+        </div>
+        <div class="cart-summary-row">
+          <span>Shipping (India Express)</span>
+          <strong style="color: #2E7D32;">FREE</strong>
+        </div>
+        <div class="cart-summary-row total-row">
+          <span>TOTAL</span>
+          <strong id="cartTotal">₹899</strong>
+        </div>
+
+        <button class="btn-cart-checkout" id="btnCartCheckout" onclick="showView('checkout'); closeCartDrawer();">
+          PROCEED TO CHECKOUT →
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+     6. VIEW CHECKOUT: E-COMMERCE CHECKOUT INTERFACE
+     ========================================================================== -->
+  <main class="view-section" id="viewCheckout">
+    <div class="checkout-page-container">
+      
+      <div class="checkout-header">
+        <a href="#" class="brand-logo" onclick="showView('landing')">
+          <span>The Magazine Co.</span>
+          <span class="dot"></span>
+        </a>
+        <span class="checkout-secure-badge">SECURE DEMO CHECKOUT</span>
+      </div>
+
+      <div class="checkout-grid">
+        
+        <!-- Left Column: Customer Form -->
+        <div class="checkout-form-col">
+          
+          <div class="form-section-box">
+            <h3>1. Contact Information</h3>
+            <div class="form-grid-2">
+              <div class="input-field">
+                <label>Full Name *</label>
+                <input type="text" id="chkFullName" value="Rohan Mehta" required>
+              </div>
+              <div class="input-field">
+                <label>Email Address *</label>
+                <input type="email" id="chkEmail" value="rohan.mehta@example.com" required>
+              </div>
+              <div class="input-field full-width">
+                <label>Mobile Number (for WhatsApp Order Tracking) *</label>
+                <input type="tel" id="chkPhone" value="+91 98765 43210" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section-box">
+            <h3>2. Shipping Address</h3>
+            <div class="form-grid-2">
+              <div class="input-field full-width">
+                <label>Street Address *</label>
+                <input type="text" id="chkAddress" value="Flat 402, Sunshine Apartments, Bandra West" required>
+              </div>
+              <div class="input-field">
+                <label>City *</label>
+                <input type="text" id="chkCity" value="Mumbai" required>
+              </div>
+              <div class="input-field">
+                <label>State *</label>
+                <input type="text" id="chkState" value="Maharashtra" required>
+              </div>
+              <div class="input-field">
+                <label>PIN Code *</label>
+                <input type="text" id="chkPin" value="400050" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section-box">
+            <h3>3. Payment Simulation</h3>
+            <div class="demo-payment-box">
+              <span class="demo-badge">PROTOTYPE DEMO MODE</span>
+              <p>No actual money will be charged. Clicking "PLACE DEMO ORDER" will simulate a successful payment and generate your order confirmation.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Order Summary Card -->
+        <div class="checkout-summary-col">
+          <div class="order-summary-card">
+            <h3>Order Summary</h3>
+
+            <div class="summary-item-preview">
+              <img src="ohotos/WhatsApp Image 2026-09-03 at 3.18.08 PM.jpeg" id="chkItemImg" alt="Magazine Cover">
+              <div>
+                <h4 id="chkItemTitle">Sarah's 21st Keepsake</h4>
+                <p id="chkItemMeta">Birthday Edition • 20 Pages</p>
+                <span class="chk-item-price" id="chkItemPrice">₹899</span>
+              </div>
+            </div>
+
+            <div class="summary-breakdown">
+              <div class="breakdown-row">
+                <span>Creation Method</span>
+                <strong id="chkItemMethodText">Designed by The Magazine Co.</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>Subtotal</span>
+                <span id="chkSubtotal">₹899</span>
+              </div>
+              <div class="breakdown-row">
+                <span>Express Shipping</span>
+                <span style="color: #2E7D32;">FREE</span>
+              </div>
+              <div class="breakdown-row">
+                <span>Taxes & Art Direction</span>
+                <span>Included</span>
+              </div>
+              <div class="breakdown-row total-row">
+                <span>TOTAL AMOUNT</span>
+                <strong id="chkTotal">₹899</strong>
+              </div>
+            </div>
+
+            <button class="btn-place-order" id="btnPlaceOrder" onclick="processDemoOrder()">
+              PLACE DEMO ORDER (₹899)
+            </button>
+
+            <div class="guarantee-note">
+              <span>+ 100% Satisfaction Archival Guarantee</span>
+              <span>+ Delivered in 4–6 Business Days</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- ==========================================================================
+     7. VIEW CONFIRMATION: ORDER SUCCESS
+     ========================================================================== -->
+  <main class="view-section" id="viewConfirmation">
+    <div class="confirmation-container">
+      
+      <div class="confirmation-card">
+        <div class="success-icon">+</div>
+        <span class="confirmation-tag" id="confirmBadge">ORDER CONFIRMED</span>
+        <h1 id="confirmHeading">Your Story Is Being Made.</h1>
+        <p class="confirmation-subtext" id="confirmSubtext">
+          Thank you for creating your magazine with <strong>The Magazine Co.</strong> We have received your order and our editorial design team is proofing your pages for high-grade print manufacturing.
+        </p>
+
+        <div class="order-id-box">
+          <span>ORDER ID:</span>
+          <strong id="confirmOrderId">#MAG-2026-8942</strong>
+        </div>
+
+        <!-- Order Stepper -->
+        <div class="order-stepper">
+          <div class="stepper-step completed">
+            <div class="dot">+</div>
+            <span>Order Placed</span>
+          </div>
+          <div class="stepper-step active">
+            <div class="dot">02</div>
+            <span>Editorial Proofing</span>
+          </div>
+          <div class="stepper-step">
+            <div class="dot">03</div>
+            <span>Printing & Binding</span>
+          </div>
+          <div class="stepper-step">
+            <div class="dot">04</div>
+            <span>Dispatched</span>
+          </div>
+        </div>
+
+        <!-- Order Details Table -->
+        <div class="confirm-details-box">
+          <div class="detail-row">
+            <span>Magazine Title:</span>
+            <strong id="confirmTitle">Sarah's 21st Keepsake</strong>
+          </div>
+          <div class="detail-row">
+            <span>Creation Method:</span>
+            <strong id="confirmMethod">Designed by The Magazine Co.</strong>
+          </div>
+          <div class="detail-row">
+            <span>Edition & Pages:</span>
+            <strong id="confirmPages">Birthday Edition (20 Pages)</strong>
+          </div>
+          <div class="detail-row">
+            <span>Photos Uploaded:</span>
+            <strong id="confirmPhotoCount">4 Photos</strong>
+          </div>
+          <div class="detail-row">
+            <span>Shipping Address:</span>
+            <strong id="confirmAddress">Flat 402, Sunshine Apartments, Bandra West, Mumbai 400050</strong>
+          </div>
+          <div class="detail-row">
+            <span>Total Paid:</span>
+            <strong id="confirmTotal">₹899 (Demo Order)</strong>
+          </div>
+        </div>
+
+        <div class="confirmation-actions" id="confirmActions">
+          <button class="btn-confirm-primary" id="btnConfirmPrimary" onclick="showView('3dpreview')">
+            VIEW YOUR 3D MAGAZINE PREVIEW
+          </button>
+
+          <button class="btn-confirm-secondary" onclick="showView('landing')">
+            BACK TO HOME
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+
+  <!-- CONTENTS OVERLAY MODAL -->
+  <div class="contents-modal" id="contentsModal">
+    <div class="contents-container">
+      <div class="contents-header">
+        <h2>CONTENTS</h2>
+        <button class="btn-close-modal" id="btnCloseModal">✕</button>
+      </div>
+
+      <div class="contents-list">
+        <a class="contents-item" data-spread="0">
+          <span class="contents-num">00</span>
+          <span class="contents-title">COVER</span>
+        </a>
+        <a class="contents-item" data-spread="1">
+          <span class="contents-num">01</span>
+          <span class="contents-title">MORE THAN A GIFT</span>
+        </a>
+        <a class="contents-item" data-spread="2">
+          <span class="contents-num">03</span>
+          <span class="contents-title">YOUR MOMENT. YOUR EDITION.</span>
+        </a>
+        <a class="contents-item" data-spread="3">
+          <span class="contents-num">05</span>
+          <span class="contents-title">OUR WORK PORTFOLIO</span>
+        </a>
+        <a class="contents-item" data-spread="4">
+          <span class="contents-num">07</span>
+          <span class="contents-title">HOW IT BECOMES YOUR STORY</span>
+        </a>
+        <a class="contents-item" data-spread="5">
+          <span class="contents-num">09</span>
+          <span class="contents-title">CHOOSE YOUR EDITION (PRICING)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
